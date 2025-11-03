@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Salt & Sea</title>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <h1 class="logo">Salt & <span>Sea</span></h1>
+      <ul class="links-list">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <div class="home" id="home">
+      <div class="left">
+        <h1 class="left-title">Welcome to Salt & Sea</h1>
+        <p>Come visit the best seafood restaurant in town!</p>
+        <button>Reserve Now</button>
+      </div>
+      <div class="right">
+        <img src="./assets/sea.jpg" alt="Seafood Restaurant" />
+      </div>
+    </div>
+
+    <!-- About Section -->
+    <div class="about" id="about">
+      <div class="leftt">
+        <h1>About Salt & Sea</h1>
+        <p>
+          Salt & Sea specializes in fresh seafood cuisine such as fish and shellfish. 
+          Our restaurant offers a marine-themed atmosphere with nautical decor. 
+          We also serve non-seafood dishes like chicken and beef to suit every taste.
+        </p>
+      </div>
+      <div class="rightt">
+        <img src="./assets/background image.jpg" alt="Restaurant interior" />
+      </div>
+    </div>
+
+    <!-- Menu Section -->
+    <div class="menu" id="menu">
+      <h1>Our Menu</h1>
+
+      <div class="menu-section">
+        <h2>Sides</h2>
+        <ul>
+          <li>Fries – 200 DA <img src="./assets/fries.jpg" width="120" alt="Fries" /></li>
+          <li>Pepper Potatoes – 250 DA <img src="./assets/pepp.jpg" width="120" alt="Pepper Potatoes" /></li>
+          <li>Green Salad – 350 DA <img src="./assets/salad.jpg" width="120" alt="Salad" /></li>
+        </ul>
+      </div>
+
+      <div class="menu-section">
+        <h2>Mains</h2>
+        <ul>
+          <li>Paella Mixta – 5000 DA <img src="./assets/pael.jpg" width="120" alt="Paella" /></li>
+          <li>Lenguado – 3000 DA <img src="./assets/len.jpg" width="120" alt="Lenguado" /></li>
+          <li>Lomo De Salmon – 2500 DA <img src="./assets/sal.jpg" width="120" alt="Salmon" /></li>
+        </ul>
+      </div>
+
+      <div class="menu-section">
+        <h2>Desserts</h2>
+        <ul>
+          <li>Red Velvet Cake – 500 DA <img src="./assets/red.jpg" width="120" alt="Red Velvet" /></li>
+          <li>Chocolate Cake – 300 DA <img src="./assets/choc.jpg" width="120" alt="Chocolate Cake" /></li>
+          <li>Cheesecake – 2500 DA <img src="./assets/cheese.jpg" width="120" alt="Cheesecake" /></li>
+        </ul>
+      </div>
+
+      <div class="menu-section">
+        <h2>Drinks</h2>
+        <ul>
+          <li>Fresh Juice – 600 DA <img src="./assets/juice.jpg" width="120" alt="Juice" /></li>
+          <li>Coffee or Tea – 300 DA <img src="./assets/coff.jpg" width="120" alt="Coffee" /></li>
+          <li>Bottled Water – 100 DA <img src="./assets/wat.jpg" width="120" alt="Water" /></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Contact Section -->
+    <div class="contact" id="contact">
+      <h1>Contact Us</h1>
+      <form>
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email" />
+
+        <label>Phone number</label>
+        <input type="number" placeholder="Enter your phone number" />
+
+        <label>Comments</label>
+        <textarea placeholder="Leave your comments here"></textarea>
+
+        <input type="button" value="Send Information" class="btn" />
+      </form>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+      <p>All Rights Reserved © Salt & Sea</p>
+    </div>
+  </body>
+</html>
+
+
+
+
+.menu {
+  padding: 60px 80px;                   /* espace intérieur */
+  background-color: #e0f7fa;            /* fond clair */
+  text-align: center;                   /* centre les titres */
+}
+
+/* organisation en grille pour le contenu du menu */
+.menu div {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));  /* colonnes automatiques */
+  align-items: center;                 /* centre verticalement */
+  justify-items: center;               /* centre horizontalement */
+  gap: 30px;                           /* espace entre les éléments */
+  padding: 20px 0;
+}
+
+.menu {
+  padding: 50px;
+  display: grid;
+  grid-template-columns: 1fr ;
+  padding: 30px;
+  align-items: center;
+  flex-direction: column;
+}
+.Sides
+.Mains
+.Desserts
+.Drinks
+{
+  text-align: center;
+  padding-bottom: 25px;
+}
+
+.position {
+  text-align: center;
+  padding-
+
+
+
+
+
+
+
+
+
+
+
+
+  padding: 40px 60px;               
+  background-color: #e0f7fa;            
+  text-align: center; 
+
+}
+
+
+.div {
+  display: grid;
+  grid-template-columns:1fr;  
+  align-items: self-start;             
+  padding: 20px ;
+}

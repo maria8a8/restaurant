@@ -1,0 +1,169 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins" sans-serif;
+  scroll-behavior: smooth;
+}
+.home {
+  height: 100vh;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("./assets/bbbbb.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+}
+.navbar {
+  background-color: white;
+  padding: 10px 40px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  position: fixed;
+  top: 25px;
+  right: 25px;
+  left: 25px;
+  border-radius: 15px;
+}
+.logo {
+  font-size: 24px;
+}
+.logo span {
+  color: rgb(148, 148, 241);
+}
+.links-list {
+  list-style-type: none;
+  display: flex;
+  flex-direction: row;
+  gap: 50px;
+}
+.links-list li a {
+  text-decoration: none;
+  color: black;
+  font-size: 16px;
+  font-weight: 500;
+}
+.links-list li a:hover {
+  color: red;
+}
+.left {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 10px;
+}
+.right img {
+  width: 400px;
+  border-radius: 15px;
+}
+.left h1 {
+  font-size: 50px;
+  color: white;
+}
+.left p {
+  color: white;
+}
+.left button,
+.btn {
+  padding: 10px;
+  border: none;
+  font-size: 18px;
+  border-radius: 10px;
+  background-color: rgba(56, 56, 231, 0.932);
+  color: white;
+}
+.left button:hover {
+  background-color: white;
+  color: rgb(111, 111, 245);
+}
+.about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding: 25px;
+  gap: 25px;
+}
+.rightt img {
+  width: 100%;
+  border-radius: 30px;
+}
+.contact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+.contact form {
+  border: 2px solid rgb(20, 107, 148);
+  border-radius: 10px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background-color: ;
+}
+.form-input {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.f {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.form-input label {
+  font-weight: 500;
+}
+.input {
+  width: 500px;
+  outline: none;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  background-color: rgb(0, 0, 0, 0.05);
+}
+.for {
+  width: 500px;
+  outline: none;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  background-color: rgb(0, 0, 0, 0.05);
+}
+
+.leftt {
+  box-shadow: 15px;
+  font-style: oblique;
+  font-size: 23px;
+}
+.H {
+  text-decoration: underline dotted;
+  text-decoration-color: black;
+}
+
+.footer {
+  background-color: rgb(32, 32, 34);
+  color: white;
+  padding: 25px;
+  text-align: center;
+  margin-top: 20px;
+}
+.h2 {
+  text-align: left;
+}
+
+
+.position {
+  text-align: center;
+  padding-bottom: 25px;
+}
+
+
+
